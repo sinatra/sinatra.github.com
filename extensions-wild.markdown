@@ -57,6 +57,8 @@ These extensions add helper methods to the request context:
    HTTP auth helpers
 1. [sinatra-simple-navigation](https://github.com/andi/sinatra-simple-navigation) enables creating
    navigations using the simple-navigation gem.
+1. [sinatra-plandalf](https://github.com/plandalf/sinatra-plandalf)
+   adds helpers for Buy buttons, checkouts and deadline timers from Plandalf.
 
 ## DSL Extensions
 
