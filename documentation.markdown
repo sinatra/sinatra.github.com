@@ -68,7 +68,7 @@ RDoc documentation courtesy of `rubydoc.info`.
 
 List of applications, libraries, websites and companies using Sinatra.
 
-### [The Sinatra Book](https://sinatra-org-book.herokuapp.com/)
+### [The Sinatra Book](https://github.com/sinatra/sinatra-book)
 
 An in-depth look at building and deploying Sinatra applications.
 Maintained by [Chris Schneider][cschneid] and [Zachary Scott][zzak].
