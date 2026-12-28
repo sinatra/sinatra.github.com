@@ -62,9 +62,9 @@ GitHub to track patch requests.
   is where the website sources are managed. There are almost always people in
   `#sinatra` that are happy to discuss, apply, and publish website patches.
 
-* [The Book](https://sinatra-org-book.herokuapp.com/) has its own [git
-  repository](https://github.com/sinatra/sinatra-book/) and build process but is
-  managed the same as the website and project codebase.
+* [The Book](https://github.com/sinatra/sinatra-book) has its own repository and
+  build process and is maintained in the same way as the website and project
+  codebase.
 
 * [Sinatra Recipes](https://github.com/sinatra/sinatra-recipes) is a community
   project where anyone is free to contribute ideas, recipes and tutorials.
